@@ -7,6 +7,8 @@ A scalable REST API that provides fast and reliable access to Indian geographica
 ##  Overview
 
 Finding accurate Indian village and administrative location data is often difficult because it is scattered across multiple datasets. This project provides a centralized REST API that allows developers to search and retrieve location information efficiently.
+To keep the project lightweight and demonstrate the complete backend architecture, the current version includes data from ** Maharashtra, Punjab, Uttar Pradesh, and Haryana only.**
+This is the initial version of the project, and I plan to expand it by adding data for all Indian states in future updates.
 
 The API is suitable for applications that require Indian address validation, location search, autocomplete, government data lookup, logistics, e-commerce, educational portals, and GIS-based systems.
 

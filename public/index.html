@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>VillageAPI Demo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <h1>VillageAPI Demo</h1>
+    <p class="subtitle">Search village and get full address</p>
+
+    <div class="search-box">
+      <input
+        type="text"
+        id="searchInput"
+        placeholder="Type village name..."
+        autocomplete="off"
+      />
+      <div id="results" class="results"></div>
+    </div>
+
+    <div id="selectedCard" class="selected-card hidden">
+      <h2>Selected Address</h2>
+      <p><strong>Village:</strong> <span id="villageName"></span></p>
+      <p><strong>Full Address:</strong> <span id="fullAddress"></span></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
